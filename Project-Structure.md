@@ -15,5 +15,6 @@ At the moment, project has three types of applications:
 
 ### Language distinction
 
-Every language-specific code should be placed in ./__app__/__language-code__/
-__language-code__ must be max 2 symbols, e.g. go, cs, ts, js, c, cp, etc.
+Every language-specific code should be placed in ./_app_/`language-code`/
+
+`language-code` must be max 2 symbols, e.g. go, cs, ts, js, c, cp, etc.
