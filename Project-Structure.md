@@ -8,7 +8,9 @@ At the moment, project has three types of applications:
 - Daemon app
 
 **Frontend Apps** are placed in ./front directory, they must contain web-applications respectively.
+
 **Backend Apps** are placed in ./back directory, they must provide any server-side serving operations, such as running web-server, database operations etc.
+
 **Daemon Apps** are placed in ./daemon directory, they must provide independent continuous parallel operations, such as seed database, creating backups, etc.
 
 ### Language distinction
